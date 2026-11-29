@@ -429,6 +429,7 @@ window.SITE = {
             "written report: the poster and your answers at it are the assessment.",
           files: [
             { label: "Project brief (3 pp)", path: "files/assignments/prob-stats/ps361-poster-project.pdf" },
+            { label: "Example poster, A1 (1 p, 150 KB)", path: "files/assignments/prob-stats/ps361-poster-example.pdf" },
           ],
         },
       ],
