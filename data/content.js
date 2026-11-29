@@ -42,7 +42,7 @@ window.SITE = {
        Paste the link printed by createEvaluation() here and the panel appears
        on all three course pages. Empty the url again to take it down. */
     evaluation: {
-      url:  "",
+      url:  "https://docs.google.com/forms/d/e/1FAIpQLSdZNHaKFs98FS9CJbzpE84oIxXKoTno2Bcu6CjdAYpYadZYjg/viewform",
       note: "Five minutes, completely anonymous, and it carries no marks. Tell me " +
             "what is working and what is not, while there are still weeks left to " +
             "do something about it. No name, no index number, no sign-in: I cannot " +
