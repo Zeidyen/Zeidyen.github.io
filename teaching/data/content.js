@@ -35,6 +35,20 @@ window.SITE = {
             "different ways to see which method lies to you. Nothing is recorded; " +
             "it all runs on your own device.",
     },
+
+    /* Mid-semester teaching evaluation (the Google Form built by
+       ~/course-teaching-evaluation). ONE link covers every course, because the
+       form's first question asks which course the student is answering about.
+       Paste the link printed by createEvaluation() here and the panel appears
+       on all three course pages. Empty the url again to take it down. */
+    evaluation: {
+      url:  "",
+      note: "Five minutes, completely anonymous, and it carries no marks. Tell me " +
+            "what is working and what is not, while there are still weeks left to " +
+            "do something about it. No name, no index number, no sign-in: I cannot " +
+            "tell which answers are yours. Please do not write your name or anyone " +
+            "else's in the boxes.",
+    },
   },
 
   /* ======================================================================

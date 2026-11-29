@@ -443,6 +443,7 @@
     return [
       [c.tutor,      "Ask the course tutor",    "Open the tutor"],
       [c.survey,     "Take the class survey",   "Open the survey"],
+      [S.site && S.site.evaluation, "Tell me how this course is going", "Open the evaluation"],
       [c.attendance, "Sign today\u2019s attendance", "Sign attendance"],
       [S.site && S.site.practice, "Play with the statistics", "Try the demos"]
     ].map(function (x) {
